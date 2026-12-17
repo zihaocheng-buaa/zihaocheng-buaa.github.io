@@ -1,5 +1,12 @@
 [
   {
+    "title": "CoWISE: Co-Evolving World Models with Agents through Semantic–Behavioral Coordination",
+    "authors": "<b>Zihao Cheng</b>, Yuheng Lu, Zeming Liu, Tianle Zhang, Boyang Xue, Xinyi Wang, Xiangrong Zhu, Yuhang Guo, Wei Lin, and Yunhong Wang",
+    "venue": "ICLR 2027",
+    "date": "2026-12-17",
+    "links": []
+  },
+  {
     "title": "Mem<sup>2</sup>Evolve: Towards Self-Evolving Agents via Co-Evolutionary Capability Expansion and Experience Distillation",
     "authors": "<b>Zihao Cheng</b>, Zeming Liu, Yingyu Shan, Xinyi Wang, Xiangrong Zhu, Yunpu Ma, Hongru Wang, Yuhang Guo, Wei Lin, and Yunhong Wang",
     "venue": "ACL 2026 Main",

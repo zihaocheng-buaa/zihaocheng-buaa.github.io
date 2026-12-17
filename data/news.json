@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-17",
+    "content": "My first-author paper CoWISE is accepted by ICLR 2027!"
+  },
+  {
     "date": "2026-09-07",
     "content": "We are excited to release our survey on Theory of Agent! This is the first survey on Agent internalization and externalization. [Paper](https://www.preprints.org/manuscript/202609.0308) / [Code](https://github.com/BUAA-IRIP-LLM/Awesome-LLM-Powered-Agent)"
   },
