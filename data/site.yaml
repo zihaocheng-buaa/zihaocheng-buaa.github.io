@@ -35,6 +35,8 @@ about: |
 nav:
   - id: publications
     label: "Publications"
+  - id: preprints
+    label: "Preprints"
   - id: other-publications
     label: "Other Publications"
   - id: projects

@@ -1,8 +1,18 @@
 [
   {
+    "title": "A Chemical Autonomous Robotic Platform for End-to-End Synthesis of Nanoparticles",
+    "authors": "Fan Gao, Hongqiang Li, Zhilong Chen, Yunai Li, Shihao Nie, <b>Zihao Cheng</b>, Zeming Liu, Yuanfang Guo, Shumin Liu, Qizhen Qin, Zhengjian Li, Lisong Zhang, Han Hu, Cunjin Li, Liang Yang, Yunhong Wang, and Guangxu Chen",
+    "venue": "<span style=\"color: #c00000;\">Nature Communications</span>",
+    "date": "2025-01-01",
+    "links": [
+      { "label": "Paper", "url": "https://www.nature.com/articles/s41467-025-62994-2" },
+      { "label": "Code", "url": "https://github.com/Nano-Cheng/C-LAB/" }
+    ]
+  },
+  {
     "title": "JARVISGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition",
     "authors": "Zixiang Chen, Yuheng Lu, <b>Zihao Cheng</b>, Zeming Liu, Jizeng Bai, Ziye Huang, Zhiyin Lin, Zihan Li, Yuhang Guo, Yunhong Wang, and Haifeng Wang",
-    "venue": "EMNLP 2026 Main",
+    "venue": "<span style=\"color: #c00000;\">EMNLP 2026 Main (Oral)</span>",
     "date": "2026-08-21",
     "links": [
       { "label": "Paper", "url": "https://arxiv.org/abs/2609.10451" },
@@ -17,16 +27,6 @@
     "links": [
       { "label": "Paper", "url": "https://arxiv.org/abs/2606.18810" },
       { "label": "Code", "url": "https://github.com/BITHLP/SC-GRPO" }
-    ]
-  },
-  {
-    "title": "A Chemical Autonomous Robotic Platform for End-to-End Synthesis of Nanoparticles",
-    "authors": "Fan Gao, Hongqiang Li, Zhilong Chen, Yunai Li, Shihao Nie, <b>Zihao Cheng</b>, Zeming Liu, Yuanfang Guo, Shumin Liu, Qizhen Qin, Zhengjian Li, Lisong Zhang, Han Hu, Cunjin Li, Liang Yang, Yunhong Wang, and Guangxu Chen",
-    "venue": "Nature Communications",
-    "date": "2025-01-01",
-    "links": [
-      { "label": "Paper", "url": "https://www.nature.com/articles/s41467-025-62994-2" },
-      { "label": "Code", "url": "https://github.com/Nano-Cheng/C-LAB/" }
     ]
   },
   {

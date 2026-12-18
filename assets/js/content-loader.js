@@ -281,7 +281,8 @@
       ]);
 
       renderPublications(publications);
-      renderPublications([...preprints, ...otherPublications], 'other-publications-list');
+      renderPreprints(preprints);
+      renderPublications(otherPublications, 'other-publications-list');
       renderProjects(projects);
       renderNews(news);
       renderHonors(honors);
