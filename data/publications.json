@@ -17,13 +17,13 @@
     ]
   },
   {
-    "title": "Behavior2Trip: Towards Personalized Travel Planning via User Behavior Trajectory",
-    "authors": "<b>Zihao Cheng</b>, Yingyu Shan, Hongru Wang, Zeming Liu, Xinyi Wang, Xiangrong Zhu, Yuhang Guo, Wei Lin, and Yunhong Wang",
-    "venue": "EMNLP 2026 Findings",
-    "date": "2026-08-21",
+    "title": "DocOS: Towards Proactive Document-Guided Actions in GUI Agents",
+    "authors": "Jingjing Liu*, Ziye Huang*, <b>Zihao Cheng</b>*, Zeming Liu, Jiahong Wu, Yuhang Guo, Kehai Chen, Yunhong Wang, and Haifeng Wang",
+    "venue": "ICML 2026",
+    "date": "2026-05-01",
     "links": [
-      { "label": "Paper", "url": "https://arxiv.org/abs/2608.26807" },
-      { "label": "Code", "url": "https://github.com/BUAA-IRIP-LLM/Behavior2Trip" }
+      { "label": "Paper", "url": "https://arxiv.org/abs/2605.18048" },
+      { "label": "Code", "url": "https://github.com/BUAA-IRIP-LLM/DocOS" }
     ]
   },
   {
@@ -37,13 +37,13 @@
     ]
   },
   {
-    "title": "DocOS: Towards Proactive Document-Guided Actions in GUI Agents",
-    "authors": "Jingjing Liu*, Ziye Huang*, <b>Zihao Cheng</b>*, Zeming Liu, Jiahong Wu, Yuhang Guo, Kehai Chen, Yunhong Wang, and Haifeng Wang",
-    "venue": "ICML 2026",
-    "date": "2026-05-01",
+    "title": "Behavior2Trip: Towards Personalized Travel Planning via User Behavior Trajectory",
+    "authors": "<b>Zihao Cheng</b>, Yingyu Shan, Hongru Wang, Zeming Liu, Xinyi Wang, Xiangrong Zhu, Yuhang Guo, Wei Lin, and Yunhong Wang",
+    "venue": "EMNLP 2026 Findings",
+    "date": "2026-08-21",
     "links": [
-      { "label": "Paper", "url": "https://arxiv.org/abs/2605.18048" },
-      { "label": "Code", "url": "https://github.com/BUAA-IRIP-LLM/DocOS" }
+      { "label": "Paper", "url": "https://arxiv.org/abs/2608.26807" },
+      { "label": "Code", "url": "https://github.com/BUAA-IRIP-LLM/Behavior2Trip" }
     ]
   }
 ]

@@ -2,10 +2,10 @@
   {
     "title": "Theory of Agent: The Science of Internalization and Externalization for LLM-based Agents",
     "authors": "<b>Zihao Cheng</b>, Yixia Li, Shengbin Yue, Yuheng Lu, Yuli Qiu, Yanzhi Tian, Haohuinan Zhang, Cheng Qian, Hongru Wang, Guanhua Chen, Zeming Liu, Yuhang Guo, Zhongyu Wei, Ke Gu, Liang Li, Jeff Z. Pan, Amos Storkey, Yunhong Wang, and Haifeng Wang",
-    "venue": "Preprint",
+    "venue": "arXiv:2612.28109",
     "date": "2026-09-07",
     "links": [
-      { "label": "Paper", "url": "https://www.preprints.org/manuscript/202609.0308" },
+      { "label": "Paper", "url": "https://arxiv.org/pdf/2612.28109" },
       { "label": "Code", "url": "https://github.com/BUAA-IRIP-LLM/Awesome-LLM-Powered-Agent" }
     ]
   },
