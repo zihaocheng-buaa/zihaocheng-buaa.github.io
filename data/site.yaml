@@ -33,10 +33,10 @@ about: |
   I interned at Baidu NLP Group and Meituan Agentic System X (ASX).
 
 nav:
-  - id: preprints
-    label: "Preprints"
   - id: publications
     label: "Publications"
+  - id: other-publications
+    label: "Other Publications"
   - id: projects
     label: "Experience"
   - id: honors

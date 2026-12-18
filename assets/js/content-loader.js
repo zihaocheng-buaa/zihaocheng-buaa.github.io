@@ -133,8 +133,8 @@
     });
   }
 
-  function renderPublications(items) {
-    const container = document.getElementById('publications-list');
+  function renderPublications(items, containerId = 'publications-list') {
+    const container = document.getElementById(containerId);
     if (!container) return;
     const html = items.map(item => {
       const links = renderLinks(item.links);
@@ -270,17 +270,18 @@
     }
 
     try {
-      const [preprints, publications, projects, news, honors, activities] = await Promise.all([
+      const [preprints, publications, otherPublications, projects, news, honors, activities] = await Promise.all([
         fetchJson('data/preprints.json'),
         fetchJson('data/publications.json'),
+        fetchJson('data/other_publications.json'),
         fetchJson('data/projects.json'),
         fetchJson('data/news.json'),
         fetchJson('data/honors.json'),
         fetchJson('data/activities.json')
       ]);
 
-      renderPreprints(preprints);
       renderPublications(publications);
+      renderPublications([...preprints, ...otherPublications], 'other-publications-list');
       renderProjects(projects);
       renderNews(news);
       renderHonors(honors);
