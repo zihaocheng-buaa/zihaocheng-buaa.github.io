@@ -24,12 +24,19 @@ profile:
 about: |
   I am a Master student at the School of Computer Science and Engineering,
   [Beihang University](https://www.buaa.edu.cn/) (BUAA),
-  supervised by [Zeming Liu](https://zmliu-buaa.github.io/).
+  supervised by [Prof. Zeming Liu](https://zmliu-buaa.github.io/).
+  I work closely with [Prof. Haifeng Wang](https://scholar.google.com/citations?hl=en&user=jgy4jCAAAAAJ&view_op=list_works&sortby=pubdate)
+  and [Prof. Yunhong Wang](https://scholar.google.com/citations?user=0ez7lA0AAAAJ&hl=en).
+  Prof. Haifeng Wang is the first Chinese president of the ACL, the founding chair of the AACL,
+  an ACL Fellow, an IEEE Fellow, a CAAI Fellow, and an Academician of the International Eurasian Academy of Science.
+  Prof. Yunhong Wang is an IEEE Fellow, an IAPR Fellow, a CCF Fellow, and a CAAI Fellow.
   My research interests focus on <span class="highlight">LLM-based Agent</span>,
   <span class="highlight">Reinforcement Learning</span>, <span class="highlight">Evaluation</span> and <span class="highlight">AI4Science</span>.
 
-  Before that, I received my B.E degree from  School of Computer and Communication Engineering,
-  [ University of Science and Technology Beijing](https://www.ustb.edu.cn/) (USTB), China, in Jul. 2025.
+  Before that, I received my B.E. degree from the School of Computer and Communication Engineering,
+  [University of Science and Technology Beijing](https://www.ustb.edu.cn/) (USTB), China, in Jul. 2025,
+  under the supervision of [Prof. Haijun Zhang](https://scholar.google.com/citations?hl=en&user=B3oYgSIAAAAJ&view_op=list_works) (IEEE Fellow)
+  and [Prof. Lintao Li](https://scholar.google.com/citations?hl=zh-CN&user=UsS-Ta4AAAAJ&view_op=list_works&sortby=pubdate).
   I interned at Baidu NLP Group and Meituan Agentic System X (ASX).
 
 nav:
