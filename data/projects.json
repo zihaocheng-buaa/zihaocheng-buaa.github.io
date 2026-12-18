@@ -9,7 +9,7 @@
   },
   {
     "company": "Meituan",
-    "role": "Agent Algorithm Intern, Agentic System X (ASX)",
+    "role": "Research Intern, Agentic System X (ASX)",
     "time": "2025.04 - Present",
     "description": "Mentor: [Xiangrong Zhu](https://scholar.google.com/citations?user=949ZRQcAAAAJ&hl=zh-CN)<br>• **Agent Self-Evolution**: Participated in building the Mem²Evolve self-evolving agent framework, designing trajectory parsing, success/failure trajectory distillation, capability-gap identification, and tool/expert-agent auto-creation & reuse pipelines to close the loop between agent capability expansion and experience accumulation.<br>• **Terminal Data Synthesis**: Built a large-scale pipeline for synthesizing Terminal-Agent training environments, parsing task objectives, applicable conditions, execution steps, executable terminal environments, verification mechanisms, and teacher trajectories from publicly available Agent Skills.<br>• **Travel-Planning Agent RL Post-training**: Built a post-training system for a travel-planning agent, constructing a POI knowledge base (attractions, hotels, restaurants) and multi-granularity search tools via the MCP protocol, and implementing multi-turn Agentic RL with VeRL to improve itinerary quality, trajectory completeness, and reasoning efficiency.",
     "date": "2025-04-01",
