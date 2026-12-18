@@ -12,7 +12,7 @@
   {
     "title": "JARVISGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition",
     "authors": "Zixiang Chen, Yuheng Lu, <b>Zihao Cheng</b>, Zeming Liu, Jizeng Bai, Ziye Huang, Zhiyin Lin, Zihan Li, Yuhang Guo, Yunhong Wang, and Haifeng Wang",
-    "venue": "<span style=\"color: #c00000;\">EMNLP 2026 Main (Oral)</span>",
+    "venue": "EMNLP 2026 Main <span style=\"color: #c00000;\">(Oral)</span>",
     "date": "2026-08-21",
     "links": [
       { "label": "Paper", "url": "https://arxiv.org/abs/2609.10451" },
