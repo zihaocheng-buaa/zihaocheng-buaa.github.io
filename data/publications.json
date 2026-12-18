@@ -37,62 +37,13 @@
     ]
   },
   {
-    "title": "DocOS: A Benchmark for Proactive Document-Guided Actions in GUI Agents",
+    "title": "DocOS: Towards Proactive Document-Guided Actions in GUI Agents",
     "authors": "Jingjing Liu*, Ziye Huang*, <b>Zihao Cheng</b>*, Zeming Liu, Jiahong Wu, Yuhang Guo, Kehai Chen, Yunhong Wang, and Haifeng Wang",
     "venue": "ICML 2026",
     "date": "2026-05-01",
     "links": [
       { "label": "Paper", "url": "https://arxiv.org/abs/2605.18048" },
       { "label": "Code", "url": "https://github.com/BUAA-IRIP-LLM/DocOS" }
-    ]
-  },
-  {
-    "title": "JARVISGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition",
-    "authors": "Zixiang Chen, Yuheng Lu, <b>Zihao Cheng</b>, Zeming Liu, Jizeng Bai, Ziye Huang, Zhiyin Lin, Zihan Li, Yuhang Guo, Yunhong Wang, and Haifeng Wang",
-    "venue": "EMNLP 2026 Main",
-    "date": "2026-08-21",
-    "links": [
-      { "label": "Paper", "url": "https://arxiv.org/abs/2609.10451" },
-      { "label": "Code", "url": "https://github.com/BUAA-IRIP-LLM/JarvisGUI" }
-    ]
-  },
-  {
-    "title": "Learning from Own Solutions: Self-Conditioned Credit Assignment for Reinforcement Learning with Verifiable Rewards",
-    "authors": "Yingyu Shan, Yuhang Guo, <b>Zihao Cheng</b>, Zeming Liu, Xiangrong Zhu, Xinyi Wang, Jiashu Yao, Wei Lin, Hongru Wang, and Heyan Huang",
-    "venue": "EMNLP 2026 Findings",
-    "date": "2026-08-21",
-    "links": [
-      { "label": "Paper", "url": "https://arxiv.org/abs/2606.18810" },
-      { "label": "Code", "url": "https://github.com/BITHLP/SC-GRPO" }
-    ]
-  },
-  {
-    "title": "A Chemical Autonomous Robotic Platform for End-to-End Synthesis of Nanoparticles",
-    "authors": "Fan Gao, Hongqiang Li, Zhilong Chen, Yunai Li, Shihao Nie, <b>Zihao Cheng</b>, Zeming Liu, Yuanfang Guo, Shumin Liu, Qizhen Qin, Zhengjian Li, Lisong Zhang, Han Hu, Cunjin Li, Liang Yang, Yunhong Wang, and Guangxu Chen",
-    "venue": "Nature Communications",
-    "date": "2025-01-01",
-    "links": [
-      { "label": "Paper", "url": "https://www.nature.com/articles/s41467-025-62994-2" },
-      { "label": "Code", "url": "https://github.com/Nano-Cheng/C-LAB/" }
-    ]
-  },
-  {
-    "title": "RepoDebug: Repository-Level Multi-Task and Multi-Language Debugging Evaluation of Large Language Models",
-    "authors": "Jingjing Liu, Zeming Liu, <b>Zihao Cheng</b>, Mengliang He, Xiaoming Shi, Yuhang Guo, Xiangrong Zhu, Yuanfang Guo, Yunhong Wang, and Haifeng Wang",
-    "venue": "EMNLP 2025 Findings",
-    "date": "2025-08-01",
-    "links": [
-      { "label": "Paper", "url": "https://arxiv.org/abs/2509.04078" },
-      { "label": "Code", "url": "https://github.com/BUAA-IRIP-LLM/RepoDebug" }
-    ]
-  },
-  {
-    "title": "Towards multi-language repository-level code generation: From-scratch to guided tasks",
-    "authors": "Jingjing Liu, Silin Li, Zeming Liu, <b>Zihao Cheng</b>, Yuhang Guo, Yuanfang Guo, Yunhong Wang, and Haifeng Wang",
-    "venue": "Neurocomputing",
-    "date": "2026-02-27",
-    "links": [
-      { "label": "Paper", "url": "https://www.sciencedirect.com/science/article/pii/S0925231226006016" }
     ]
   }
 ]
